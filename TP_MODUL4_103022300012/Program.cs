@@ -1,12 +1,7 @@
-﻿using System;
+﻿Console.WriteLine("\nSimulasi Door Machine");
 
-class Program
-{
-    static void Main(string[] args)
-    {
-        KodePos kp = new KodePos();
+DoorMachine door = new DoorMachine();
 
-        Console.WriteLine("Kode Pos Batununggal: " + kp.getKodePos("Batununggal"));
-        Console.WriteLine("Kode Pos Kujangsari: " + kp.getKodePos("Kujangsari"));
-    }
-}
+door.BukaPintu();
+door.KunciPintu();
+door.BukaPintu();
